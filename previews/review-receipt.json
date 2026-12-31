@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 152512,
-    "path": "\\\\?\\C:\\github\\poiesis\\state-library-victoria\\dist\\state-library-victoria.10d",
+    "path": "\\/?/<workspace>/poiesis/state-library-victoria/dist/state-library-victoria.10d",
     "sha256": "5e236447df8249006797d9ed6e38baacd6c384fa4805bdf5103986532aa527bb"
   },
   "textures": {

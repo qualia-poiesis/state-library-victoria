@@ -1,0 +1,27 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "state-library-victoria",
+  "org": "poiesis",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/state-library-victoria-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/state-library-victoria-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/state-library-victoria-cartoon.10d",
+  "resolution": 1024,
+  "ktx2_keys": [
+    "textures/ktx2/2efe4c89651b541a5e2e2d7e9b6c994a9a5fd10b26fa358256c03f63bf6e4c8f/rgba8.ktx2",
+    "textures/ktx2/11f7dd5fcb3ad22e9df2ad162816d267bb37f5813450e7df7454fe3c3b750ae1/rgba8.ktx2",
+    "textures/ktx2/7a1a591f7326382ef2b38a84eaf98d7cd9a118583a42ce757f8d5384545a50c4/rgba8.ktx2",
+    "textures/ktx2/98786be3c86ff3f1a67bf7e67aaef18e2753bd0411f434644d84c0cbf116bba6/rgba8.ktx2",
+    "textures/ktx2/6ca5a078b974167489aaf402c6cc2b30407bf261ae1e891c586da2283a4739bf/rgba8.ktx2",
+    "textures/ktx2/bead712f6030188677a66038f76ecc8cbbf70c893ca49ac9ec3efeb5c025e5e2/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/state-library-victoria",
+  "png_textures": [
+    "dist/textures/2efe4c89651b541a5e2e2d7e9b6c994a9a5fd10b26fa358256c03f63bf6e4c8f.png",
+    "dist/textures/11f7dd5fcb3ad22e9df2ad162816d267bb37f5813450e7df7454fe3c3b750ae1.png",
+    "dist/textures/7a1a591f7326382ef2b38a84eaf98d7cd9a118583a42ce757f8d5384545a50c4.png",
+    "dist/textures/98786be3c86ff3f1a67bf7e67aaef18e2753bd0411f434644d84c0cbf116bba6.png",
+    "dist/textures/6ca5a078b974167489aaf402c6cc2b30407bf261ae1e891c586da2283a4739bf.png",
+    "dist/textures/bead712f6030188677a66038f76ecc8cbbf70c893ca49ac9ec3efeb5c025e5e2.png"
+  ]
+}
