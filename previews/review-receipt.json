@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      113.4000015258789,
+      115.65791320800781,
       40.279998779296875,
-      113.4000015258789
+      115.65791320800781
     ],
     "bounds_min": [
-      -113.4000015258789,
-      0.0,
-      -113.4000015258789
+      -115.65791320800781,
+      -0.7825000286102295,
+      -115.65791320800781
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 456.15252685546875,
+    "camera_distance": 465.2315673828125,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      20.139999389648438,
+      19.748748779296875,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 456.15252685546875,
+    "requested_camera_distance": 465.2315673828125,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 8784,
-    "vertex_count": 4478,
+    "triangle_count": 51024,
+    "vertex_count": 25598,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 152512,
-    "path": "\\/?/<workspace>/poiesis/state-library-victoria/dist/state-library-victoria.10d",
-    "sha256": "5e236447df8249006797d9ed6e38baacd6c384fa4805bdf5103986532aa527bb"
+    "bytes": 706432,
+    "path": "\\\\?\\C:\\github\\poiesis\\state-library-victoria\\dist\\state-library-victoria.10d",
+    "sha256": "12d1ce076c8d673d33424cb32073f7311c22d08cf18a7202cbcf3bfd5ffb9c36"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/state-library-victoria.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\state-library-victoria\\dist\\state-library-victoria.hmc",
+    "hmc_sha256": "74b19f4cdf5f01313ee32ad76c51720869e6878e85ff0cb505647cd3f281aaf4",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 184351,
-      "camera_distance_applied": 456.15252685546875,
-      "camera_distance_requested": 456.15252685546875,
+      "bytes": 679840,
+      "camera_distance_applied": 465.2315673828125,
+      "camera_distance_requested": 465.2315673828125,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        19.748748779296875,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "9fa5acf12566858dd973b7083f4bc9e8ff8778ef0dbe55a253c9a6860aa565ad",
-      "width": 2048
+      "height": 768,
+      "sha256": "f85f15a8061fa3dabdf8399a7826e1cf35835ed443be8a4da5f2761eb4071a65",
+      "width": 768
     },
     {
-      "bytes": 181261,
-      "camera_distance_applied": 456.15252685546875,
-      "camera_distance_requested": 456.15252685546875,
+      "bytes": 676851,
+      "camera_distance_applied": 465.2315673828125,
+      "camera_distance_requested": 465.2315673828125,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        19.748748779296875,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "88f664b1a902a5d70f04244a0a4f6af832d813fab324a6b2d059845c69bbed41",
-      "width": 2048
+      "height": 768,
+      "sha256": "28b7a57635878cdb3975a702d9e11c0886ef58510d3c8e3790bbd4d19664ee61",
+      "width": 768
     },
     {
-      "bytes": 157226,
-      "camera_distance_applied": 456.15252685546875,
-      "camera_distance_requested": 456.15252685546875,
+      "bytes": 674689,
+      "camera_distance_applied": 465.2315673828125,
+      "camera_distance_requested": 465.2315673828125,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        19.748748779296875,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "e9531425b41a6dda2508e094a35c8af6815247f932db18724befe6b5af9bf01b",
-      "width": 2048
+      "height": 768,
+      "sha256": "b837bd44746c607425eee7cb3a937806c58452ba745de631f1a5129b53cef18e",
+      "width": 768
     }
   ]
 }
