@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 706432,
-    "path": "\\\\?\\C:\\github\\poiesis\\state-library-victoria\\dist\\state-library-victoria.10d",
+    "path": "state-library-victoria/dist/state-library-victoria.10d",
     "sha256": "12d1ce076c8d673d33424cb32073f7311c22d08cf18a7202cbcf3bfd5ffb9c36"
   },
   "textures": {
     "asset_key": "outputs/state-library-victoria.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\state-library-victoria\\dist\\state-library-victoria.hmc",
+    "hmc_path": "state-library-victoria/dist/state-library-victoria.hmc",
     "hmc_sha256": "74b19f4cdf5f01313ee32ad76c51720869e6878e85ff0cb505647cd3f281aaf4",
     "requested": 0,
     "resident": 0
